@@ -16,11 +16,11 @@ Tugas Mata Kuliah Struktur Data — Implementasi java.util.HashMap pada Aplikasi
 ### 1. Tampilan Utama & Pencarian Berhasil
 ![Pencarian Berhasil] <img width="1844" height="961" alt="Screenshot 2026-12-23 224303" src="https://github.com/user-attachments/assets/6b16b996-eb4d-4756-9811-3dcd40c7ecff" />
 
-2. Penanganan Exception (kata tidak ditemukan)
+### 2. Penanganan Exception (kata tidak ditemukan)
 ![Kata Tidak Ada Dikampus] <img width="1838" height="928" alt="Screenshot 2026-12-23 224324" src="https://github.com/user-attachments/assets/93241c72-e49a-4309-9c85-28138f2829d5" />
 
 ## Cara Menjalankan Progam
 1. Pastikan Java Development Kit (JDK) sudah terinstal.
 2. komplikasi kode sumber:
-   ```bash
-javac KamusMini.java
+   ```bash 
+   javac KamusMini.java
