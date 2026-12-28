@@ -1,11 +1,13 @@
 # tugas-kamus-mini-hashmap
 Tugas Mata Kuliah Struktur Data — Implementasi java.util.HashMap pada Aplikasi GUI Java.
 
-Identitas Kelompok
+# Identitas Kelompok
 Chaerul Sahri Ramadhan 1 (202510370110289)
 Deskripsi Fitur
-Penyimpanan Key-Value dengan HashMap: Menggunakan HashMap<String, String> yang menyimpan 115 kosakata bahasa Inggris sebagai Key dan terjemahan bahasa Indonesia sebagai Value dengan kompleksitas pencarian rata-rata O(1).
-Antarmuka GUI Interaktif (Java Swing): Dilengkapi kolom input Kata, kolom hasil Terjemahan, serta tombol Terjemahkan (mendukung klik tombol maupun penekanan tombol Enter).
+Penyimpanan Key-Value dengan HashMap: Menggunakan HashMap<String, String> yang menyimpan 115 kosakata bahasa Inggris sebagai
+Key dan terjemahan bahasa Indonesia sebagai Value dengan kompleksitas pencarian rata-rata O(1).
+Antarmuka GUI Interaktif (Java Swing): Dilengkapi kolom input Kata, kolom hasil Terjemahan, serta tombol Terjemahkan (mendukung
+klik tombol maupun penekanan tombol Enter).
 Case-Insensitive Search: Input otomatis diubah ke huruf kecil (toLowerCase()) dan dibersihkan dari spasi berlebih (trim()) agar pencarian tetap akurat meskipun pengguna mengetik huruf kapital.
 Penanganan Exception (KataTidakDitemukanException): Apabila kata yang dicari tidak tersedia di dalam HashMap (kamus.get(key) == null), sistem melemparkan Exception dan menampilkan dialog peringatan Kata tidak ada di kamus.
 Screenshot Aplikasi
